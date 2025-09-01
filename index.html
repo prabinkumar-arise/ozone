@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Protect the Ozone Layer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .mobile-menu {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height 0.5s ease, opacity 0.5s ease;
+    }
+    .mobile-menu.open {
+      max-height: 500px;
+      opacity: 1;
+    }
+    /* Animate hamburger to X */
+    .bar {
+      display: block;
+      width: 24px;
+      height: 2px;
+      margin: 5px auto;
+      transition: all 0.3s ease-in-out;
+      background-color: white;
+    }
+    .open-btn .bar:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+    .open-btn .bar:nth-child(2) {
+      opacity: 0;
+    }
+    .open-btn .bar:nth-child(3) {
+      transform: rotate(-45deg) translate(5px, -5px);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-sky-50 via-white to-emerald-50 text-gray-900 flex flex-col items-center justify-start">
+
+  <!-- Navbar -->
+  <nav class="w-full bg-teal-600 text-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+      <h1 class="text-lg font-bold">Ozone Protection</h1>
+      <button id="menu-btn" class="md:hidden focus:outline-none flex flex-col justify-center">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="#home" class="hover:underline">Home</a></li>
+        <li><a href="#about" class="hover:underline">About</a></li>
+        <li><a href="#messages" class="hover:underline">Key Messages</a></li>
+        <li><a href="#quick" class="hover:underline">Quick Facts</a></li>
+      </ul>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden bg-teal-700">
+      <ul class="flex flex-col space-y-2 p-4">
+        <li><a href="#home" class="block hover:underline">Home</a></li>
+        <li><a href="#about" class="block hover:underline">About</a></li>
+        <li><a href="#messages" class="block hover:underline">Key Messages</a></li>
+        <li><a href="#quick" class="block hover:underline">Quick Facts</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Heading -->
+  <section id="home" class="w-full text-center py-6 px-4">
+    <div class="w-full bg-gradient-to-r from-teal-600 to-sky-500 text-white py-6 px-4 rounded-2xl shadow-md mb-8">
+      <h1 class="text-xl md:text-3xl font-extrabold leading-tight">
+        Protection of the Ozone Layer and Preventing Climate Change
+      </h1>
+      <p class="mt-2 text-sm md:text-base opacity-90">Shield the Sky, Save the Earth — small actions today, big protection tomorrow.</p>
+    </div>
+  </section>
+
+  <!-- Points Section -->
+  <section class="max-w-3xl bg-white shadow-lg rounded-2xl p-6 md:p-8 text-base md:text-lg leading-relaxed text-gray-700 mx-4" id="points">
+    <ul class="list-disc pl-5 space-y-3">
+      <li>🌍 <strong>The ozone layer</strong> acts as Earth’s protective shield, filtering out harmful ultraviolet radiation from the sun. In simple words, it is like Earth’s sunscreen.</li>
+      <li>⚠️ <strong>Danger:</strong> Ozone-depleting substances (ODS) and hydrofluorocarbons (HFCs) weaken this layer and intensify climate change. Easier to say: harmful gases make the planet hotter and less safe.</li>
+      <li>🤝 <strong>Global wins:</strong> International agreements like the Montreal Protocol have already cut many harmful emissions — proof that collective action works. Put simply: when countries work together, Earth gets better.</li>
+      <li>🔁 <strong>Switch & Sustain:</strong> Adopting safe, low-GWP alternatives and recycling old equipment prevents leaks and reduces warming. Easy step: use eco-friendly products and recycle properly.</li>
+      <li>🌱 <strong>Everyday power:</strong> Simple choices — energy-efficient appliances, proper disposal, and awareness — add up to real climate protection. In short: little habits create big change.</li>
+    </ul>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="max-w-3xl bg-white shadow-lg rounded-2xl p-6 md:p-8 text-base md:text-lg leading-relaxed text-gray-700 mx-4 mt-6">
+    <h2 class="text-xl md:text-2xl font-bold mb-4 text-teal-700">About</h2>
+    <ul class="list-disc pl-5 space-y-3">
+      <li>This topic emphasizes the urgent need to stop chemicals that damage the ozone and warm the planet. Simply: fewer bad chemicals means a safer sky.</li>
+      <li>ODS thin the ozone, increasing UV exposure — leading to more skin cancers, cataracts, and ecosystem harm. Easy to remember: less ozone means more sun damage.</li>
+      <li>HFCs may not destroy ozone but are potent greenhouse gases; phasing them down buys us time to cool the climate. Easier words: cutting HFCs slows global warming.</li>
+      <li>Awareness, policy, and technology together create scalable solutions — from labs to local shops. In short: science + rules + awareness = better future.</li>
+      <li>Working together globally ensures cleaner air, safer food systems, and healthier generations to come. Simply put: teamwork makes a healthier world.</li>
+    </ul>
+  </section>
+
+  <!-- Key Messages Section -->
+  <section id="messages" class="max-w-3xl bg-gradient-to-r from-emerald-50 to-white border-l-4 border-teal-600 shadow-sm rounded-lg p-6 mx-4 mt-6">
+    <h3 class="text-lg md:text-xl font-semibold mb-3">Key Messages & Slogans</h3>
+    <ul class="space-y-2 text-gray-800 text-sm md:text-base">
+      <li>✔️ <strong>Shield the Sky, Save the Earth.</strong></li>
+      <li>✔️ <strong>Ozone protection = Climate protection.</strong></li>
+      <li>✔️ <strong>Small Actions = Big Protection.</strong></li>
+      <li>✔️ <strong>Every harmful gas stopped today is a safer tomorrow.</strong></li>
+      <li class="mt-3 italic text-teal-700">Together, we can heal the ozone and cool the planet.</li>
+    </ul>
+  </section>
+
+  <!-- Quick Facts Section -->
+  <section id="quick" class="max-w-3xl bg-yellow-50 shadow-md rounded-2xl p-6 md:p-8 text-base md:text-lg leading-relaxed text-gray-800 mx-4 mt-6">
+    <h3 class="text-lg md:text-xl font-bold mb-3 text-yellow-700">Quick Facts</h3>
+    <ul class="list-disc pl-5 space-y-2">
+      <li>The ozone is Earth’s sunscreen.</li>
+      <li>Bad gases = hotter planet.</li>
+      <li>Teamwork between countries heals Earth.</li>
+      <li>Eco-products + recycling = less warming.</li>
+      <li>Small daily habits create big change.</li>
+      <li>Less ozone = more sunburn risk.</li>
+      <li>Cutting HFCs slows climate change.</li>
+      <li>Science + rules + awareness = safe future.</li>
+      <li>Global teamwork = clean air and healthy life.</li>
+    </ul>
+  </section>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+      menuBtn.classList.toggle('open-btn');
+    });
+  </script>
+
+</body>
+</html>
